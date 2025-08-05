@@ -1,7 +1,7 @@
 # this script calculates how many more times you can skip your classes!!
 
 # fixed variables
-total = 100 
+total = 100
 minimum = 75
 
 # interchangable varibles
